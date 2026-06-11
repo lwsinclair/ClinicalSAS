@@ -1,0 +1,208 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA work.dm1
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote work.dm1 (5 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.ae2
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote work.ae2 (5 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.iconsent
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote work.iconsent (5 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.trtend
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote work.trtend (5 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.trtstart
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote work.trtstart (5 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA rawdm
+
+
+NOTE: Read 5 rows from work.dm1.
+NOTE: Wrote rawdm (5 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA rawae
+
+
+NOTE: Read 5 rows from work.ae2.
+NOTE: Wrote rawae (5 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA rawiconsent
+
+
+NOTE: Read 5 rows from work.iconsent.
+NOTE: Wrote rawiconsent (5 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA rawtrtend
+
+
+NOTE: Read 5 rows from work.trtend.
+NOTE: Wrote rawtrtend (5 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA rawtrtstart
+
+
+NOTE: Read 5 rows from work.trtstart.
+NOTE: Wrote rawtrtstart (5 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=rawdm
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 5 rows from rawdm.
+NOTE: Wrote dm1 (5 rows, 8 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA dm2
+
+
+NOTE: Read 5 rows from dm1.
+NOTE: Wrote dm2 (5 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA death1
+
+
+NOTE: Read 5 rows from rawae.
+NOTE: Wrote death1 (2 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=dm2
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 5 rows from dm2.
+NOTE: Wrote dm2 (5 rows, 10 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=death1
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 2 rows from death1.
+NOTE: Wrote death1 (2 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA icdate
+
+
+NOTE: Read 5 rows from rawiconsent.
+NOTE: Wrote icdate (5 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=icdate
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 5 rows from icdate.
+NOTE: Wrote icdate (5 rows, 2 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=rawtrtstart
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 5 rows from rawtrtstart.
+NOTE: Wrote start (5 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA start1
+
+
+NOTE: Read 5 rows from start.
+NOTE: Wrote start1 (5 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA start2
+
+
+NOTE: Read 5 rows from start1.
+NOTE: Wrote start2 (5 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=rawtrtend
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 5 rows from rawtrtend.
+NOTE: Wrote end (5 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA end1
+
+
+NOTE: Read 5 rows from end.
+NOTE: Wrote end1 (5 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA end2
+
+
+NOTE: Read 5 rows from end1.
+NOTE: Wrote end2 (5 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dm3
+
+NOTE: Stream 1 processed 5 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 2 processed 5 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 3 processed 2 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 4 processed 5 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 5 processed 5 rows, max BY-group size: 1 (O(1) memory verified)
+
+NOTE: Wrote dm3 (5 rows, 22 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option VALIDVARNAME changed to UPCASE.
+NOTE: DATA sdtmdm
+
+
+NOTE: Read 5 rows from dm3.
+NOTE: Wrote sdtmdm (5 rows, 23 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=sdtmdm
+
+NOTE: PROC PRINT completed: 5 observations printed, 23 variables
+NOTE: PROC CONTENTS data=sdtmdm
+
+NOTE: PROC CONTENTS completed: 5 observations, 23 variables

@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_dmsdtm_mapping",
+  "source_file": "DMSDTM.sas",
+  "source_blob_sha": null,
+  "source_commit": "67760d806c696aacb6ba108341b3ccb3929269a7",
+  "tier": "real_data",
+  "notes": "CDISC SDTM DM domain mapping script. Reads from five clinical datasets (dm1, ae2, iconsent, trtend, trtstart) via a 'finalraw' libname. Substituted with inline DATALINES mock data (5 subjects) in work library. All PROC SORT, DATA step merges, PROC PRINT and PROC CONTENTS logic is unchanged. Output: sdtmdm dataset with 23 CDISC variables across 5 subjects."
+}

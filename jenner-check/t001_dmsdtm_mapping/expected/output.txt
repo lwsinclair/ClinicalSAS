@@ -1,0 +1,47 @@
+
+  Obs   STUDYID  DOMAIN       USUBJID  SUBJID  SITEID  SEX   RACE  ETHNIC  AGE  AGEU  COUNTRY  BRTHDTC     RFICDTC      DTHDTC  DTHFL     RFSTDTC     RFENDTC    RFXSTDTC    RFXENDTC             ARM     ARMCD          ACTARM  ACTARMCD
+-----  --------  ------  ------------  ------  ------  ---  -----  ------  ---  ----  -------  -------  ----------  ----------  -----  ----------  ----------  ----------  ----------  --------------  --------  --------------  --------
+    1  STUDY001  DM      STUDY001-001  001     101       .  WHITE       .   35     .  USA      1985     2020-01-16                     2020-01-16  2020-02-15  2020-01-16  2020-02-15  Maxl Tablet     MAXLTAB   Maxl Tablet     MAXLTAB
+    2  STUDY001  DM      STUDY001-002  002     101       .  BLACK       .   42     .  USA      1978     2020-01-21                     2020-01-21  2020-02-20  2020-01-21  2020-02-20  Maxl Capsule    MAXLCAP   Maxl Capsule    MAXLCAP
+    3  STUDY001  DM      STUDY001-003  003     102       .  ASIAN       .   30     .  USA      1990     2020-01-26  2020-03-10  y      2020-01-26  2020-02-25  2020-01-26  2020-02-25  Maxl Tablet     MAXLTAB   Maxl Tablet     MAXLTAB
+    4  STUDY001  DM      STUDY001-004  004     102       .  WHITE       .   38     .  USA      1982     2020-01-31  2020-04-05  y      2020-01-31  2020-03-01  2020-01-31  2020-03-01  Maxl Capsule    MAXLCAP   Maxl Capsule    MAXLCAP
+    5  STUDY001  DM      STUDY001-005  005     103       .  WHITE       .   45     .  USA      1975     2020-02-05                     2020-02-05  2020-03-06  2020-02-05  2020-03-06  Screen Failure  SCRNFAIL  Screen Failure  SCRNFAIL
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: sdtmdm
+Observations:  5
+Variables:     23
+
+Variables (in creation order):
+
+  #  Variable  Type    Len  Format  Label
+---  --------  ----  -----  ------  ----------------------------------
+  1  STUDYID   Char     10          Study Identifier
+  2  DOMAIN    Char    200          Domain Abbreviation
+  3  USUBJID   Char     18          Unique Subject Identifier 
+  4  SUBJID    Char      8          Subject Identifier for the Study
+  5  SITEID    Char      3          Study Site Identifier
+  6  SEX        Num      8          Sex
+  7  RACE      Char     41          Race
+  8  ETHNIC     Num      8          Ethnicity
+  9  AGE        Num      8          Age
+ 10  AGEU       Num      8          Age Units
+ 11  COUNTRY   Char      3          Country
+ 12  BRTHDTC   Char    200          Date/Time of Birth
+ 13  RFICDTC   Char     19          Date/Time of Informed Consent
+ 14  DTHDTC    Char    200          Date/Time of Death
+ 15  DTHFL     Char    200          Subject Death Flag
+ 16  RFSTDTC   Char     19          Subject Reference Start Date/Time
+ 17  RFENDTC   Char     19          Subject Reference End Date/Time
+ 18  RFXSTDTC  Char     19          Date/Time of First Study Treatment
+ 19  RFXENDTC  Char     19          Date/Time of Last Study Treatment 
+ 20  ARM       Char     60          Description Of Planned Arm
+ 21  ARMCD     Char     20          Planned Arm Code
+ 22  ACTARM    Char     60          Description of Actual Arm
+ 23  ACTARMCD  Char     20          Actual Arm Code
+
+-------------------------------------------------------------------------------
+
